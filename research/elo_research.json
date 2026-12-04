@@ -2,143 +2,143 @@
   "change_policy": "Five-match change compares the current post-result rating with the pre-match rating five EPL appearances back. Season change compares with the first pre-match rating of the latest EPL season.",
   "current_ratings": [
     {
-      "change_5_matches": 10.33057487767178,
+      "change_5_matches": 4.671760516848053,
       "rank": 1,
-      "rating": 1686.4383139018605,
-      "season_change": 36.758272697878056,
+      "rating": 1684.822113996406,
+      "season_change": 35.142072792423505,
       "team": "Arsenal"
     },
     {
-      "change_5_matches": -40.568797939234855,
+      "change_5_matches": -23.843124789740614,
       "rank": 2,
-      "rating": 1635.8263210583686,
-      "season_change": 4.830065833294611,
+      "rating": 1641.2487192150359,
+      "season_change": 10.252463989961825,
       "team": "Man City"
     },
     {
-      "change_5_matches": 13.457693635141368,
+      "change_5_matches": 10.974346993185463,
       "rank": 3,
-      "rating": 1595.8415590093718,
-      "season_change": 27.497621641851993,
+      "rating": 1600.8657673602133,
+      "season_change": 32.52182999269348,
       "team": "Liverpool"
     },
     {
-      "change_5_matches": 45.08936717439815,
+      "change_5_matches": 29.47816151544521,
       "rank": 4,
-      "rating": 1582.377777291975,
-      "season_change": 21.82901319045618,
+      "rating": 1579.6158316913081,
+      "season_change": 19.067067589789303,
       "team": "Bournemouth"
     },
     {
-      "change_5_matches": 3.331514619924519,
+      "change_5_matches": -1.1454182052204942,
       "rank": 5,
-      "rating": 1559.1872113280326,
-      "season_change": -8.390890718793116,
+      "rating": 1566.0135534957146,
+      "season_change": -1.564548551111102,
       "team": "Aston Villa"
     },
     {
-      "change_5_matches": -10.06453688158581,
+      "change_5_matches": 0.20496371187846307,
       "rank": 6,
-      "rating": 1558.859758800402,
-      "season_change": 27.749676885319104,
+      "rating": 1561.6217044010689,
+      "season_change": 30.51162248598598,
       "team": "Brighton"
     },
     {
-      "change_5_matches": 20.297466769829953,
+      "change_5_matches": 20.736716114500496,
       "rank": 7,
-      "rating": 1554.7890487244385,
-      "season_change": 26.98573189273452,
+      "rating": 1556.405248629893,
+      "season_change": 28.60193179818907,
       "team": "Brentford"
     },
     {
-      "change_5_matches": 20.188286304633948,
+      "change_5_matches": 13.457622269879039,
       "rank": 8,
-      "rating": 1539.0284489166047,
-      "season_change": 32.537477811041754,
+      "rating": 1533.6060507599375,
+      "season_change": 27.11507965437454,
       "team": "Leeds"
     },
     {
-      "change_5_matches": -41.250285146312535,
+      "change_5_matches": 14.584432778789505,
       "rank": 9,
-      "rating": 1522.8489789980258,
-      "season_change": -61.16142922065956,
-      "team": "Man United"
-    },
-    {
-      "change_5_matches": 18.374373168430793,
-      "rank": 10,
-      "rating": 1522.5611744259895,
-      "season_change": 6.429183776547006,
+      "rating": 1530.443328696587,
+      "season_change": 14.311338047144545,
       "team": "Newcastle"
     },
     {
-      "change_5_matches": 7.391907421484802,
-      "rank": 11,
-      "rating": 1519.979881038934,
-      "season_change": 14.349615231352118,
-      "team": "Everton"
-    },
-    {
-      "change_5_matches": 12.869868518742123,
-      "rank": 12,
-      "rating": 1513.443297331882,
-      "season_change": 18.129722322956468,
-      "team": "Hull"
-    },
-    {
-      "change_5_matches": -37.142267408519956,
-      "rank": 13,
-      "rating": 1511.8932109244167,
-      "season_change": -13.053101330307754,
+      "change_5_matches": -16.659119469203006,
+      "rank": 10,
+      "rating": 1517.925224723571,
+      "season_change": -7.021087531153398,
       "team": "Chelsea"
     },
     {
-      "change_5_matches": 9.010860620610174,
+      "change_5_matches": -36.28317935862401,
+      "rank": 11,
+      "rating": 1514.9668247274283,
+      "season_change": -69.0435834912571,
+      "team": "Man United"
+    },
+    {
+      "change_5_matches": 4.608179709171964,
+      "rank": 12,
+      "rating": 1513.153538871252,
+      "season_change": 7.5232730636701035,
+      "team": "Everton"
+    },
+    {
+      "change_5_matches": 11.380629995685013,
+      "rank": 13,
+      "rating": 1510.7771082480408,
+      "season_change": 15.46353323911535,
+      "team": "Hull"
+    },
+    {
+      "change_5_matches": -0.9522849553550259,
       "rank": 14,
-      "rating": 1495.6520114466728,
-      "season_change": -18.790012310418433,
+      "rating": 1497.6947184791834,
+      "season_change": -16.7473052779078,
       "team": "Fulham"
     },
     {
-      "change_5_matches": 10.24212463763729,
+      "change_5_matches": 11.856528726394572,
       "rank": 15,
-      "rating": 1493.5167939679259,
-      "season_change": -16.602653636852665,
+      "rating": 1496.182983051767,
+      "season_change": -13.936464553011547,
       "team": "Nott'm Forest"
     },
     {
-      "change_5_matches": 34.8791248770126,
+      "change_5_matches": 18.385283704339372,
       "rank": 16,
-      "rating": 1492.635520747022,
-      "season_change": 25.675258516627764,
+      "rating": 1490.5928137145113,
+      "season_change": 23.63255148411713,
       "team": "Tottenham"
     },
     {
-      "change_5_matches": -8.443294159806555,
+      "change_5_matches": 9.491359937869902,
       "rank": 17,
-      "rating": 1481.112699696809,
-      "season_change": -38.5267670607534,
-      "team": "Sunderland"
-    },
-    {
-      "change_5_matches": -9.323539793531154,
-      "rank": 18,
-      "rating": 1472.9659534742373,
-      "season_change": -27.034046525762733,
+      "rating": 1479.7750005971625,
+      "season_change": -20.22499940283751,
       "team": "Coventry"
     },
     {
-      "change_5_matches": -46.807387087172174,
+      "change_5_matches": -12.15923663256035,
+      "rank": 18,
+      "rating": 1476.0884913459674,
+      "season_change": -43.55097541159489,
+      "team": "Sunderland"
+    },
+    {
+      "change_5_matches": -41.1673062260877,
       "rank": 19,
-      "rating": 1441.0246225489584,
-      "season_change": -58.43647814195765,
+      "rating": 1434.992608749804,
+      "season_change": -64.468491941112,
       "team": "Crystal Palace"
     },
     {
-      "change_5_matches": -11.863054209354459,
+      "change_5_matches": -17.620316337195845,
       "rank": 20,
-      "rating": 1433.0900218339145,
-      "season_change": -0.7762608545542662,
+      "rating": 1426.2809747109893,
+      "season_change": -7.585307977479488,
       "team": "Ipswich"
     }
   ],
@@ -333,6 +333,11 @@
         "date": "2026-11-29",
         "rating": 1690.0874847087473,
         "season_start_year": 2026
+      },
+      {
+        "date": "2026-12-02",
+        "rating": 1686.4383139018605,
+        "season_start_year": 2026
       }
     ],
     "Aston Villa": [
@@ -524,6 +529,11 @@
       {
         "date": "2026-11-28",
         "rating": 1560.7344456077346,
+        "season_start_year": 2026
+      },
+      {
+        "date": "2026-12-02",
+        "rating": 1559.1872113280326,
         "season_start_year": 2026
       }
     ],
@@ -717,6 +727,11 @@
         "date": "2026-11-29",
         "rating": 1572.1251362753087,
         "season_start_year": 2026
+      },
+      {
+        "date": "2026-12-02",
+        "rating": 1582.377777291975,
+        "season_start_year": 2026
       }
     ],
     "Brentford": [
@@ -908,6 +923,11 @@
       {
         "date": "2026-11-28",
         "rating": 1542.8880161868328,
+        "season_start_year": 2026
+      },
+      {
+        "date": "2026-12-02",
+        "rating": 1554.7890487244385,
         "season_start_year": 2026
       }
     ],
@@ -1101,6 +1121,11 @@
         "date": "2026-11-29",
         "rating": 1572.657262232092,
         "season_start_year": 2026
+      },
+      {
+        "date": "2026-12-02",
+        "rating": 1558.859758800402,
+        "season_start_year": 2026
       }
     ],
     "Chelsea": [
@@ -1293,6 +1318,11 @@
         "date": "2026-11-27",
         "rating": 1520.7796343838806,
         "season_start_year": 2026
+      },
+      {
+        "date": "2026-12-02",
+        "rating": 1511.8932109244167,
+        "season_start_year": 2026
       }
     ],
     "Coventry": [
@@ -1354,6 +1384,11 @@
       {
         "date": "2026-11-28",
         "rating": 1479.4368797956456,
+        "season_start_year": 2026
+      },
+      {
+        "date": "2026-12-01",
+        "rating": 1472.9659534742373,
         "season_start_year": 2026
       }
     ],
@@ -1547,6 +1582,11 @@
         "date": "2026-11-29",
         "rating": 1451.7131067365178,
         "season_start_year": 2026
+      },
+      {
+        "date": "2026-12-02",
+        "rating": 1441.0246225489584,
+        "season_start_year": 2026
       }
     ],
     "Everton": [
@@ -1738,6 +1778,11 @@
       {
         "date": "2026-11-29",
         "rating": 1519.9535651497051,
+        "season_start_year": 2026
+      },
+      {
+        "date": "2026-12-02",
+        "rating": 1519.979881038934,
         "season_start_year": 2026
       }
     ],
@@ -1931,6 +1976,11 @@
         "date": "2026-11-29",
         "rating": 1505.904652463339,
         "season_start_year": 2026
+      },
+      {
+        "date": "2026-12-03",
+        "rating": 1495.6520114466728,
+        "season_start_year": 2026
       }
     ],
     "Hull": [
@@ -1992,6 +2042,11 @@
       {
         "date": "2026-11-29",
         "rating": 1502.7548131443225,
+        "season_start_year": 2026
+      },
+      {
+        "date": "2026-12-02",
+        "rating": 1513.443297331882,
         "season_start_year": 2026
       }
     ],
@@ -2105,6 +2160,11 @@
         "date": "2026-11-28",
         "rating": 1431.5427875542125,
         "season_start_year": 2026
+      },
+      {
+        "date": "2026-12-01",
+        "rating": 1433.0900218339145,
+        "season_start_year": 2026
       }
     ],
     "Leeds": [
@@ -2216,6 +2276,11 @@
       {
         "date": "2026-11-28",
         "rating": 1532.5575225951964,
+        "season_start_year": 2026
+      },
+      {
+        "date": "2026-12-02",
+        "rating": 1539.0284489166047,
         "season_start_year": 2026
       }
     ],
@@ -2409,6 +2474,11 @@
         "date": "2026-11-29",
         "rating": 1595.8678748986008,
         "season_start_year": 2026
+      },
+      {
+        "date": "2026-12-02",
+        "rating": 1595.8415590093718,
+        "season_start_year": 2026
       }
     ],
     "Man City": [
@@ -2600,6 +2670,11 @@
       {
         "date": "2026-11-29",
         "rating": 1632.1771502514819,
+        "season_start_year": 2026
+      },
+      {
+        "date": "2026-12-02",
+        "rating": 1635.8263210583686,
         "season_start_year": 2026
       }
     ],
@@ -2793,6 +2868,11 @@
         "date": "2026-11-28",
         "rating": 1534.7500115356315,
         "season_start_year": 2026
+      },
+      {
+        "date": "2026-12-02",
+        "rating": 1522.8489789980258,
+        "season_start_year": 2026
       }
     ],
     "Newcastle": [
@@ -2984,6 +3064,11 @@
       {
         "date": "2026-11-29",
         "rating": 1508.7636709942994,
+        "season_start_year": 2026
+      },
+      {
+        "date": "2026-12-02",
+        "rating": 1522.5611744259895,
         "season_start_year": 2026
       }
     ],
@@ -3177,6 +3262,11 @@
         "date": "2026-11-27",
         "rating": 1484.630370508462,
         "season_start_year": 2026
+      },
+      {
+        "date": "2026-12-02",
+        "rating": 1493.5167939679259,
+        "season_start_year": 2026
       }
     ],
     "Sunderland": [
@@ -3288,6 +3378,11 @@
       {
         "date": "2026-11-29",
         "rating": 1493.605216020167,
+        "season_start_year": 2026
+      },
+      {
+        "date": "2026-12-02",
+        "rating": 1481.112699696809,
         "season_start_year": 2026
       }
     ],
@@ -3481,12 +3576,17 @@
         "date": "2026-11-29",
         "rating": 1480.1430044236638,
         "season_start_year": 2026
+      },
+      {
+        "date": "2026-12-03",
+        "rating": 1492.635520747022,
+        "season_start_year": 2026
       }
     ]
   },
   "history_policy": "Every plotted value is an exact leakage-safe pre-match rating. The graph covers the latest three years. Current-season matches are kept individually; earlier months keep the final pre-match snapshot in each calendar month. Same-day results are applied only after all fixtures on that date are frozen.",
-  "history_start_date": "2023-11-29",
-  "latest_match_date": "2026-11-29",
+  "history_start_date": "2023-12-03",
+  "latest_match_date": "2026-12-03",
   "latest_season_start_year": 2026,
   "model": "elo_1x2_v1",
   "parameters": {
